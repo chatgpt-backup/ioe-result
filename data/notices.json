@@ -1,5 +1,10 @@
 [
     {
+        "nep_date": "2026-12-14",
+        "title": "Result MSC II Year II Part Thesis 2083 Bhadra",
+        "link": "https://exam.ioe.tu.edu.np/notices/16672"
+    },
+    {
         "nep_date": "2026-12-07",
         "title": "Result BE/BAR: BAR V Year I Part 2083 Bhadra",
         "link": "https://exam.ioe.tu.edu.np/notices/16575"
@@ -23,10 +28,5 @@
         "nep_date": "2026-11-03",
         "title": "Result BE/BAR: II Year I Part 2083 Shrawan (Lateral Entry)",
         "link": "https://exam.ioe.tu.edu.np/notices/16051"
-    },
-    {
-        "nep_date": "2026-11-02",
-        "title": "Result BE/BAR: II Year I Part 2083 Shrawan (Back)",
-        "link": "https://exam.ioe.tu.edu.np/notices/16046"
     }
 ]
