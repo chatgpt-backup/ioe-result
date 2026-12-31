@@ -1,5 +1,10 @@
 [
     {
+        "nep_date": "2026-12-31",
+        "title": "Result BE/BAR: COMP, ELEC, INFO II/II 2083 Bhadra",
+        "link": "https://exam.ioe.tu.edu.np/notices/16932"
+    },
+    {
         "nep_date": "2026-12-28",
         "title": "Result BE/BAR: AERO, AGRI, ARCH, AUTO, CHEM, INDU, MECH II/II 2083 Bhadra",
         "link": "https://exam.ioe.tu.edu.np/notices/16861"
@@ -23,10 +28,5 @@
         "nep_date": "2026-12-14",
         "title": "Result MSC II Year II Part Thesis 2083 Bhadra",
         "link": "https://exam.ioe.tu.edu.np/notices/16672"
-    },
-    {
-        "nep_date": "2026-12-07",
-        "title": "Result BE/BAR: BAR V Year I Part 2083 Bhadra",
-        "link": "https://exam.ioe.tu.edu.np/notices/16575"
     }
 ]
